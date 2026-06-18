@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: voxxeddays
+  title: voxxeddays
+  description: CRUD service generated from the Platform Engineering 201 workshop template
+  annotations:
+    github.com/project-slug: maarten-vandeperre/voxxeddays
+    backstage.io/kubernetes-id: voxxeddays
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/part-of=voxxeddays
+  tags:
+    - java
+    - quarkus
+    - react
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests
